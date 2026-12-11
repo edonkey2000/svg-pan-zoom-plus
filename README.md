@@ -2,6 +2,8 @@
 
 [svg-pan-zoom](https://github.com/bumbu/svg-pan-zoom) v3.6.0 with added two-finger pinch-to-zoom for touch screens. Drop-in replacement, same API.
 
+![Pinch-to-zoom demo](demo.gif)
+
 ```html
 <script src="svg-pan-zoom-plus.js"></script>
 ```
