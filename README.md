@@ -19,7 +19,7 @@ Project page: https://github.com/edonkey2000/svg-pan-zoom-plus
 This library solves the biggest limitation of the original `svg-pan-zoom` (lack of native mobile pinch-to-zoom) without forcing you to use abandoned dependencies like `Hammer.js` or rewrite your code for a different library.
 
 | Feature | `svg-pan-zoom-plus` | `bumbu/svg-pan-zoom` | `anvaka/panzoom` | `@panzoom/panzoom` |
-| :--- | :---: | :---: | :---: | :---: |
+| :--- | :--- | :--- | :--- | :--- |
 | **Native Pinch-to-Zoom** | ✅ Built-in | ❌ Requires Hammer.js | ✅ Built-in | ✅ Built-in |
 | **Zero Dependencies** | ✅ Yes | ⚠️ No (for touch) | ✅ Yes | ✅ Yes |
 | **`svg-pan-zoom` API Compatible** | ✅ 100% Drop-in | ✅ Original | ❌ Different API | ❌ Different API |
